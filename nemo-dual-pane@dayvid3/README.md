@@ -2,6 +2,7 @@
 
 * Nemo file manager: Open or close an extra pane that is a split view that shows two folders side by side.
 * Actions should be saved to ~/.local/share/nemo/actions
+* *Note: These Actions work with the default x11 desktop, not Wayland sessions.*
 
 ## DESCRIPTION
 
@@ -17,4 +18,4 @@ The following packages must be installed:
 
 
 
-* xdotool
+* xautomation
