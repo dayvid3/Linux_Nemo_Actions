@@ -1,9 +1,10 @@
-# Linux_Nemo_Actions
+# Linux Nemo Actions
 
 
 
 * This repo contains custom Actions that add useful native commands to the context menu in Linux Nemo file manager.
 * Actions should be saved to ~/.local/share/nemo/actions
+* Note: These Actions work with the default x11 desktop, not Wayland sessions.
 
 ## Actions
 
@@ -20,4 +21,4 @@ The following packages must be installed:
 
 
 
-* xdotool
+* xautomation
