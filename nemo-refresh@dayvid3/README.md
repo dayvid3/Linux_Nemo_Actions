@@ -4,6 +4,7 @@
 
 * Nemo file manager: Reload the current window.
 * Actions should be saved to ~/.local/share/nemo/actions
+* *Note: These Actions work with the default x11 desktop, not Wayland sessions.*
 
 ## DESCRIPTION
 
@@ -18,4 +19,4 @@ The following packages must be installed:
 
 
 
-* xdotool
+* xautomation
